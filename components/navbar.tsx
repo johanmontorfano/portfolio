@@ -31,7 +31,6 @@ export function Navbar() {
                 GitHub
             </Link>
             <div className="divider divider-horizontal max-sm:hidden" />
-            <Link href="/blog">Blog</Link>
             <Link href="/auth/redirect">Account</Link>
         </div>
     </div>

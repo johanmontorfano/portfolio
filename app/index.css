@@ -28,9 +28,9 @@
     --color-warning-content: oklch(28% 0.066 53.813);
     --color-error: oklch(70% 0.191 22.216);
     --color-error-content: oklch(25% 0.092 26.042);
-    --radius-selector: 1rem;
-    --radius-field: 1rem;
-    --radius-box: 1rem;
+    --radius-selector: 0rem;
+    --radius-field: 0rem;
+    --radius-box: 0rem;
     --size-selector: 0.25rem;
     --size-field: 0.25rem;
     --border: 1px;
